@@ -1,0 +1,24 @@
+# Grade de exemplo (simplificada, ficticia) inspirada em um curso de Engenharia de Software.
+# Formato: codigo;nome;cargaHoraria;preRequisitos (separados por virgula; vazio = nenhum)
+INF101;Introducao a Programacao;96;
+INF102;Matematica Discreta;64;
+INF103;Calculo 1;64;
+INF104;Introducao a Engenharia de Software;64;
+INF105;Logica Matematica;64;
+INF201;Estruturas de Dados 1;64;INF101
+INF202;Programacao Orientada a Objetos;64;INF101
+INF203;Arquitetura de Computadores;64;INF101
+INF204;Probabilidade e Estatistica;64;INF103
+INF205;Requisitos de Software;64;INF104
+INF301;Estruturas de Dados 2;64;INF201
+INF302;Banco de Dados;64;INF201,INF102
+INF303;Sistemas Operacionais;64;INF203,INF201
+INF304;Linguagens e Paradigmas de Programacao;64;INF202,INF105
+INF305;Projeto de Software;64;INF202,INF205
+INF401;Analise e Projeto de Algoritmos;64;INF301,INF102
+INF402;Redes de Computadores;64;INF303
+INF403;Teste de Software;64;INF305
+INF404;Inteligencia Artificial;64;INF301,INF204,INF105
+INF501;Sistemas Distribuidos;64;INF402,INF302
+INF502;Arquitetura de Software;64;INF305,INF302
+INF601;Trabalho de Conclusao de Curso;128;INF401,INF403,INF502

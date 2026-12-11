@@ -1,0 +1,7 @@
+# Disciplinas ja cursadas pelo estudante (um codigo por linha)
+INF101
+INF102
+INF103
+INF104
+INF201
+INF202

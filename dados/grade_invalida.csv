@@ -1,0 +1,7 @@
+# Grade com erros propositais, para testar a validacao.
+AAA1;Disciplina A;64;CCC3
+BBB2;Disciplina B;64;AAA1
+CCC3;Disciplina C;64;BBB2
+DDD4;Disciplina D;64;ZZZ9
+EEE5;Disciplina E;0;
+EEE5;Disciplina E repetida;64;
